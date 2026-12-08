@@ -1,6 +1,6 @@
 {
- "version": "4.2.4",
- "size": 1152259,
- "sha256": "107d4deef208eb9d945bce4c52c39215fc4ff7641f8bfa4b36a9c707b327465d",
+ "version": "4.2.5",
+ "size": 1167598,
+ "sha256": "585fad235482d35942f8f24c8042085bea4eff7b720e9299d0dd062fc0b312c2",
  "file": "moonloader/KatrineHelper.lua"
 }
